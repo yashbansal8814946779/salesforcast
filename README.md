@@ -129,7 +129,7 @@ The models were evaluated using:
 
 👨‍💻 Author
 
-MD Mozammil Ansary
+Yash Bansal
 
 Machine Learning & Data Science Enthusiast
 Interested in Predictive Analytics & Forecasting
